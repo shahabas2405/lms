@@ -1,0 +1,20 @@
+#header_container{
+    background-color: #224ca5;
+    color: #ffffff;
+}
+
+@media (max-width: 991px){
+    #login_form_email,#login_form_password,#login_form_login{
+        background: #ffffff;
+        color: #808080;
+    }
+    #left_container{
+        text-align: center;
+    }
+    #footer_container{
+        background-color: white;
+    }
+    .bgclr{
+        background:linear-gradient(#ffffff, #edf0f5);
+    }
+}
